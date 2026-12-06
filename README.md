@@ -32,4 +32,8 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [2097-valid-arrangement-of-pairs](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/2097-valid-arrangement-of-pairs/) | Hard |
+## Database
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0180-consecutive-numbers](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/0180-consecutive-numbers/) | Medium |
 <!---LeetCode Topics End-->
