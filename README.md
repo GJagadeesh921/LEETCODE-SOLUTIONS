@@ -36,6 +36,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0180-consecutive-numbers](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/0180-consecutive-numbers/) | Medium |
+| [0181-employees-earning-more-than-their-managers](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/0181-employees-earning-more-than-their-managers/) | Easy |
 ## String
 | Problem Name | Difficulty |
 | ------- | ------- |
