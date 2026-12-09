@@ -7,6 +7,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0001-two-sum](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/0001-two-sum/) | Easy |
+| [0188-best-time-to-buy-and-sell-stock-iv](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/0188-best-time-to-buy-and-sell-stock-iv/) | Hard |
 | [2097-valid-arrangement-of-pairs](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/2097-valid-arrangement-of-pairs/) | Hard |
 | [2301-match-substring-after-replacement](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/2301-match-substring-after-replacement/) | Hard |
 ## Hash Table
@@ -53,6 +54,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 ## Dynamic Programming
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0188-best-time-to-buy-and-sell-stock-iv](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/0188-best-time-to-buy-and-sell-stock-iv/) | Hard |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/2086-minimum-number-of-food-buckets-to-feed-the-hamsters/) | Medium |
 ## Greedy
 | Problem Name | Difficulty |
