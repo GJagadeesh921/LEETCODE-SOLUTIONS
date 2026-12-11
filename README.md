@@ -19,6 +19,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | ------- | ------- |
 | [0001-two-sum](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/0001-two-sum/) | Easy |
 | [0187-repeated-dna-sequences](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/0187-repeated-dna-sequences/) | Medium |
+| [0202-happy-number](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/0202-happy-number/) | Easy |
 | [2295-replace-elements-in-an-array](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/2295-replace-elements-in-an-array/) | Medium |
 | [2301-match-substring-after-replacement](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/2301-match-substring-after-replacement/) | Hard |
 ## Depth-First Search
@@ -106,10 +107,12 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0189-rotate-array](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/0189-rotate-array/) | Medium |
+| [0202-happy-number](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/0202-happy-number/) | Easy |
 ## Two Pointers
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0189-rotate-array](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/0189-rotate-array/) | Medium |
+| [0202-happy-number](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/0202-happy-number/) | Easy |
 | [3983-subsequence-after-one-replacement](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/3983-subsequence-after-one-replacement/) | Medium |
 ## Divide and Conquer
 | Problem Name | Difficulty |
@@ -148,4 +151,8 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0200-number-of-islands](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/0200-number-of-islands/) | Medium |
+## Floyd's Cycle Finding Algorithm
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0202-happy-number](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/0202-happy-number/) | Easy |
 <!---LeetCode Topics End-->
