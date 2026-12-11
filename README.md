@@ -9,6 +9,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0001-two-sum](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/0001-two-sum/) | Easy |
 | [0188-best-time-to-buy-and-sell-stock-iv](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/0188-best-time-to-buy-and-sell-stock-iv/) | Hard |
 | [0189-rotate-array](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/0189-rotate-array/) | Medium |
+| [0198-house-robber](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/0198-house-robber/) | Medium |
 | [2097-valid-arrangement-of-pairs](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/2097-valid-arrangement-of-pairs/) | Hard |
 | [2295-replace-elements-in-an-array](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/2295-replace-elements-in-an-array/) | Medium |
 | [2301-match-substring-after-replacement](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/2301-match-substring-after-replacement/) | Hard |
@@ -61,6 +62,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0188-best-time-to-buy-and-sell-stock-iv](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/0188-best-time-to-buy-and-sell-stock-iv/) | Hard |
+| [0198-house-robber](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/0198-house-robber/) | Medium |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/2086-minimum-number-of-food-buckets-to-feed-the-hamsters/) | Medium |
 ## Greedy
 | Problem Name | Difficulty |
