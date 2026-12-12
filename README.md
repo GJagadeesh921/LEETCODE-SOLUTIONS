@@ -30,10 +30,12 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | ------- | ------- |
 | [0199-binary-tree-right-side-view](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/0199-binary-tree-right-side-view/) | Medium |
 | [0200-number-of-islands](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/0200-number-of-islands/) | Medium |
+| [0207-course-schedule](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/0207-course-schedule/) | Medium |
 | [2097-valid-arrangement-of-pairs](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/2097-valid-arrangement-of-pairs/) | Hard |
 ## Graph Theory
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0207-course-schedule](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/0207-course-schedule/) | Medium |
 | [2097-valid-arrangement-of-pairs](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/2097-valid-arrangement-of-pairs/) | Hard |
 ## Eulerian Circuit
 | Problem Name | Difficulty |
@@ -146,6 +148,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | ------- | ------- |
 | [0199-binary-tree-right-side-view](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/0199-binary-tree-right-side-view/) | Medium |
 | [0200-number-of-islands](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/0200-number-of-islands/) | Medium |
+| [0207-course-schedule](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/0207-course-schedule/) | Medium |
 ## Binary Tree
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -196,4 +199,12 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0204-count-primes](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/0204-count-primes/) | Medium |
+## Topological Sort
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0207-course-schedule](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/0207-course-schedule/) | Medium |
+## Directed Acyclic Graph
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0207-course-schedule](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/0207-course-schedule/) | Medium |
 <!---LeetCode Topics End-->
