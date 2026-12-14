@@ -20,6 +20,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0217-contains-duplicate](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/0217-contains-duplicate/) | Easy |
 | [0218-the-skyline-problem](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/0218-the-skyline-problem/) | Hard |
 | [0219-contains-duplicate-ii](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/0219-contains-duplicate-ii/) | Easy |
+| [0220-contains-duplicate-iii](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/0220-contains-duplicate-iii/) | Hard |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/2088-count-fertile-pyramids-in-a-land/) | Hard |
 | [2097-valid-arrangement-of-pairs](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/2097-valid-arrangement-of-pairs/) | Hard |
 | [2295-replace-elements-in-an-array](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/2295-replace-elements-in-an-array/) | Medium |
@@ -117,6 +118,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0187-repeated-dna-sequences](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/0187-repeated-dna-sequences/) | Medium |
 | [0209-minimum-size-subarray-sum](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/0209-minimum-size-subarray-sum/) | Medium |
 | [0219-contains-duplicate-ii](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/0219-contains-duplicate-ii/) | Easy |
+| [0220-contains-duplicate-iii](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/0220-contains-duplicate-iii/) | Hard |
 ## Rolling Hash
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -199,6 +201,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0215-kth-largest-element-in-an-array](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/0215-kth-largest-element-in-an-array/) | Medium |
 | [0217-contains-duplicate](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/0217-contains-duplicate/) | Easy |
 | [0218-the-skyline-problem](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/0218-the-skyline-problem/) | Hard |
+| [0220-contains-duplicate-iii](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/0220-contains-duplicate-iii/) | Hard |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/3732-maximum-product-of-three-elements-after-one-replacement/) | Medium |
 ## Linked List
 | Problem Name | Difficulty |
@@ -288,4 +291,9 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0218-the-skyline-problem](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/0218-the-skyline-problem/) | Hard |
+| [0220-contains-duplicate-iii](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/0220-contains-duplicate-iii/) | Hard |
+## Bucket Sort
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0220-contains-duplicate-iii](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/0220-contains-duplicate-iii/) | Hard |
 <!---LeetCode Topics End-->
