@@ -87,6 +87,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0208-implement-trie-prefix-tree](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/0208-implement-trie-prefix-tree/) | Medium |
 | [0211-design-add-and-search-words-data-structure](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/0211-design-add-and-search-words-data-structure/) | Medium |
 | [0212-word-search-ii](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/0212-word-search-ii/) | Hard |
+| [0224-basic-calculator](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/0224-basic-calculator/) | Hard |
 | [1844-replace-all-digits-with-characters](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/1844-replace-all-digits-with-characters/) | Easy |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/2086-minimum-number-of-food-buckets-to-feed-the-hamsters/) | Medium |
 | [2301-match-substring-after-replacement](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/2301-match-substring-after-replacement/) | Hard |
@@ -147,6 +148,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0202-happy-number](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/0202-happy-number/) | Easy |
 | [0204-count-primes](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/0204-count-primes/) | Medium |
 | [0223-rectangle-area](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/0223-rectangle-area/) | Medium |
+| [0224-basic-calculator](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/0224-basic-calculator/) | Hard |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/3732-maximum-product-of-three-elements-after-one-replacement/) | Medium |
 ## Two Pointers
 | Problem Name | Difficulty |
@@ -224,6 +226,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | ------- | ------- |
 | [0203-remove-linked-list-elements](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/0203-remove-linked-list-elements/) | Easy |
 | [0206-reverse-linked-list](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/0206-reverse-linked-list/) | Easy |
+| [0224-basic-calculator](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/0224-basic-calculator/) | Hard |
 ## Enumeration
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -312,4 +315,8 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0223-rectangle-area](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/0223-rectangle-area/) | Medium |
+## Stack
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0224-basic-calculator](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/0224-basic-calculator/) | Hard |
 <!---LeetCode Topics End-->
