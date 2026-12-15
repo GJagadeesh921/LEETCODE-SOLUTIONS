@@ -116,6 +116,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0190-reverse-bits](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/0190-reverse-bits/) | Easy |
 | [0191-number-of-1-bits](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/0191-number-of-1-bits/) | Easy |
 | [0201-bitwise-and-of-numbers-range](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/0201-bitwise-and-of-numbers-range/) | Medium |
+| [0222-count-complete-tree-nodes](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/0222-count-complete-tree-nodes/) | Medium |
 ## Sliding Window
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -174,6 +175,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0199-binary-tree-right-side-view](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/0199-binary-tree-right-side-view/) | Medium |
+| [0222-count-complete-tree-nodes](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/0222-count-complete-tree-nodes/) | Medium |
 ## Breadth-First Search
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -186,6 +188,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0199-binary-tree-right-side-view](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/0199-binary-tree-right-side-view/) | Medium |
+| [0222-count-complete-tree-nodes](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/0222-count-complete-tree-nodes/) | Medium |
 ## Union-Find
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -264,6 +267,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0209-minimum-size-subarray-sum](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/0209-minimum-size-subarray-sum/) | Medium |
+| [0222-count-complete-tree-nodes](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/0222-count-complete-tree-nodes/) | Medium |
 ## Prefix Sum
 | Problem Name | Difficulty |
 | ------- | ------- |
