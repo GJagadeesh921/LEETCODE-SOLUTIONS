@@ -48,6 +48,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0207-course-schedule](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/0207-course-schedule/) | Medium |
 | [0210-course-schedule-ii](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/0210-course-schedule-ii/) | Medium |
 | [0211-design-add-and-search-words-data-structure](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/0211-design-add-and-search-words-data-structure/) | Medium |
+| [0226-invert-binary-tree](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/0226-invert-binary-tree/) | Easy |
 | [1992-find-all-groups-of-farmland](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/1992-find-all-groups-of-farmland/) | Medium |
 | [2097-valid-arrangement-of-pairs](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/2097-valid-arrangement-of-pairs/) | Hard |
 ## Graph Theory
@@ -179,6 +180,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | ------- | ------- |
 | [0199-binary-tree-right-side-view](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/0199-binary-tree-right-side-view/) | Medium |
 | [0222-count-complete-tree-nodes](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/0222-count-complete-tree-nodes/) | Medium |
+| [0226-invert-binary-tree](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/0226-invert-binary-tree/) | Easy |
 ## Breadth-First Search
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -186,12 +188,14 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0200-number-of-islands](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/0200-number-of-islands/) | Medium |
 | [0207-course-schedule](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/0207-course-schedule/) | Medium |
 | [0210-course-schedule-ii](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/0210-course-schedule-ii/) | Medium |
+| [0226-invert-binary-tree](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/0226-invert-binary-tree/) | Easy |
 | [1992-find-all-groups-of-farmland](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/1992-find-all-groups-of-farmland/) | Medium |
 ## Binary Tree
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0199-binary-tree-right-side-view](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/0199-binary-tree-right-side-view/) | Medium |
 | [0222-count-complete-tree-nodes](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/0222-count-complete-tree-nodes/) | Medium |
+| [0226-invert-binary-tree](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/0226-invert-binary-tree/) | Easy |
 ## Union-Find
 | Problem Name | Difficulty |
 | ------- | ------- |
