@@ -126,6 +126,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0191-number-of-1-bits](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/0191-number-of-1-bits/) | Easy |
 | [0201-bitwise-and-of-numbers-range](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/0201-bitwise-and-of-numbers-range/) | Medium |
 | [0222-count-complete-tree-nodes](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/0222-count-complete-tree-nodes/) | Medium |
+| [0231-power-of-two](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/0231-power-of-two/) | Easy |
 ## Sliding Window
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -158,6 +159,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0223-rectangle-area](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/0223-rectangle-area/) | Medium |
 | [0224-basic-calculator](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/0224-basic-calculator/) | Hard |
 | [0227-basic-calculator-ii](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/0227-basic-calculator-ii/) | Medium |
+| [0231-power-of-two](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/0231-power-of-two/) | Easy |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/3732-maximum-product-of-three-elements-after-one-replacement/) | Medium |
 ## Two Pointers
 | Problem Name | Difficulty |
@@ -242,6 +244,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0203-remove-linked-list-elements](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/0203-remove-linked-list-elements/) | Easy |
 | [0206-reverse-linked-list](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/0206-reverse-linked-list/) | Easy |
 | [0224-basic-calculator](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/0224-basic-calculator/) | Hard |
+| [0231-power-of-two](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/0231-power-of-two/) | Easy |
 ## Enumeration
 | Problem Name | Difficulty |
 | ------- | ------- |
