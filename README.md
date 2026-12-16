@@ -23,6 +23,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0220-contains-duplicate-iii](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/0220-contains-duplicate-iii/) | Hard |
 | [0221-maximal-square](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/0221-maximal-square/) | Medium |
 | [0228-summary-ranges](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/0228-summary-ranges/) | Easy |
+| [0229-majority-element-ii](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/0229-majority-element-ii/) | Medium |
 | [1992-find-all-groups-of-farmland](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/1992-find-all-groups-of-farmland/) | Medium |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/2088-count-fertile-pyramids-in-a-land/) | Hard |
 | [2097-valid-arrangement-of-pairs](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/2097-valid-arrangement-of-pairs/) | Hard |
@@ -40,6 +41,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0208-implement-trie-prefix-tree](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/0208-implement-trie-prefix-tree/) | Medium |
 | [0217-contains-duplicate](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/0217-contains-duplicate/) | Easy |
 | [0219-contains-duplicate-ii](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/0219-contains-duplicate-ii/) | Easy |
+| [0229-majority-element-ii](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/0229-majority-element-ii/) | Medium |
 | [2295-replace-elements-in-an-array](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/2295-replace-elements-in-an-array/) | Medium |
 | [2301-match-substring-after-replacement](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/2301-match-substring-after-replacement/) | Hard |
 ## Depth-First Search
@@ -224,6 +226,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0217-contains-duplicate](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/0217-contains-duplicate/) | Easy |
 | [0218-the-skyline-problem](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/0218-the-skyline-problem/) | Hard |
 | [0220-contains-duplicate-iii](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/0220-contains-duplicate-iii/) | Hard |
+| [0229-majority-element-ii](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/0229-majority-element-ii/) | Medium |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/3732-maximum-product-of-three-elements-after-one-replacement/) | Medium |
 ## Linked List
 | Problem Name | Difficulty |
@@ -335,4 +338,12 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0225-implement-stack-using-queues](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/0225-implement-stack-using-queues/) | Easy |
+## Counting
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0229-majority-element-ii](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/0229-majority-element-ii/) | Medium |
+## Boyer–Moore Majority Vote Algorithm
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0229-majority-element-ii](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/0229-majority-element-ii/) | Medium |
 <!---LeetCode Topics End-->
