@@ -28,6 +28,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [2295-replace-elements-in-an-array](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/2295-replace-elements-in-an-array/) | Medium |
 | [2301-match-substring-after-replacement](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/2301-match-substring-after-replacement/) | Hard |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/3732-maximum-product-of-three-elements-after-one-replacement/) | Medium |
+| [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element/) | Medium |
 ## Hash Table
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -103,6 +104,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0221-maximal-square](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/0221-maximal-square/) | Medium |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/2086-minimum-number-of-food-buckets-to-feed-the-hamsters/) | Medium |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/2088-count-fertile-pyramids-in-a-land/) | Hard |
+| [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element/) | Medium |
 ## Greedy
 | Problem Name | Difficulty |
 | ------- | ------- |
