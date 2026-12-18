@@ -171,6 +171,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | ------- | ------- |
 | [0189-rotate-array](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/0189-rotate-array/) | Medium |
 | [0202-happy-number](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/0202-happy-number/) | Easy |
+| [0234-palindrome-linked-list](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/0234-palindrome-linked-list/) | Easy |
 | [3983-subsequence-after-one-replacement](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/3983-subsequence-after-one-replacement/) | Medium |
 ## Divide and Conquer
 | Problem Name | Difficulty |
@@ -243,6 +244,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | ------- | ------- |
 | [0203-remove-linked-list-elements](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/0203-remove-linked-list-elements/) | Easy |
 | [0206-reverse-linked-list](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/0206-reverse-linked-list/) | Easy |
+| [0234-palindrome-linked-list](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/0234-palindrome-linked-list/) | Easy |
 ## Recursion
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -251,6 +253,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0224-basic-calculator](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/0224-basic-calculator/) | Hard |
 | [0231-power-of-two](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/0231-power-of-two/) | Easy |
 | [0233-number-of-digit-one](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/0233-number-of-digit-one/) | Hard |
+| [0234-palindrome-linked-list](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/0234-palindrome-linked-list/) | Easy |
 ## Enumeration
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -350,6 +353,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0225-implement-stack-using-queues](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/0225-implement-stack-using-queues/) | Easy |
 | [0227-basic-calculator-ii](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/0227-basic-calculator-ii/) | Medium |
 | [0232-implement-queue-using-stacks](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/0232-implement-queue-using-stacks/) | Easy |
+| [0234-palindrome-linked-list](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/0234-palindrome-linked-list/) | Easy |
 ## Queue
 | Problem Name | Difficulty |
 | ------- | ------- |
