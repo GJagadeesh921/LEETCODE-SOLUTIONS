@@ -63,6 +63,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0230-kth-smallest-element-in-a-bst](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/0230-kth-smallest-element-in-a-bst/) | Medium |
 | [0235-lowest-common-ancestor-of-a-binary-search-tree](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/0235-lowest-common-ancestor-of-a-binary-search-tree/) | Medium |
 | [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/0236-lowest-common-ancestor-of-a-binary-tree/) | Medium |
+| [0257-binary-tree-paths](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/0257-binary-tree-paths/) | Easy |
 | [1992-find-all-groups-of-farmland](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/1992-find-all-groups-of-farmland/) | Medium |
 | [2097-valid-arrangement-of-pairs](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/2097-valid-arrangement-of-pairs/) | Hard |
 ## Graph Theory
@@ -106,6 +107,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0227-basic-calculator-ii](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/0227-basic-calculator-ii/) | Medium |
 | [0241-different-ways-to-add-parentheses](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/0241-different-ways-to-add-parentheses/) | Medium |
 | [0242-valid-anagram](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/0242-valid-anagram/) | Easy |
+| [0257-binary-tree-paths](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/0257-binary-tree-paths/) | Easy |
 | [1844-replace-all-digits-with-characters](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/1844-replace-all-digits-with-characters/) | Easy |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/1961-check-if-string-is-a-prefix-of-array/) | Easy |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/2086-minimum-number-of-food-buckets-to-feed-the-hamsters/) | Medium |
@@ -215,6 +217,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0230-kth-smallest-element-in-a-bst](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/0230-kth-smallest-element-in-a-bst/) | Medium |
 | [0235-lowest-common-ancestor-of-a-binary-search-tree](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/0235-lowest-common-ancestor-of-a-binary-search-tree/) | Medium |
 | [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/0236-lowest-common-ancestor-of-a-binary-tree/) | Medium |
+| [0257-binary-tree-paths](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/0257-binary-tree-paths/) | Easy |
 ## Breadth-First Search
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -233,6 +236,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0230-kth-smallest-element-in-a-bst](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/0230-kth-smallest-element-in-a-bst/) | Medium |
 | [0235-lowest-common-ancestor-of-a-binary-search-tree](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/0235-lowest-common-ancestor-of-a-binary-search-tree/) | Medium |
 | [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/0236-lowest-common-ancestor-of-a-binary-tree/) | Medium |
+| [0257-binary-tree-paths](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/0257-binary-tree-paths/) | Easy |
 ## Union-Find
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -337,6 +341,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | ------- | ------- |
 | [0212-word-search-ii](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/0212-word-search-ii/) | Hard |
 | [0216-combination-sum-iii](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/0216-combination-sum-iii/) | Medium |
+| [0257-binary-tree-paths](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/0257-binary-tree-paths/) | Easy |
 ## Heap (Priority Queue)
 | Problem Name | Difficulty |
 | ------- | ------- |
