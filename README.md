@@ -180,6 +180,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0231-power-of-two](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/0231-power-of-two/) | Easy |
 | [0233-number-of-digit-one](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/0233-number-of-digit-one/) | Hard |
 | [0241-different-ways-to-add-parentheses](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/0241-different-ways-to-add-parentheses/) | Medium |
+| [0258-add-digits](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/0258-add-digits/) | Easy |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/3732-maximum-product-of-three-elements-after-one-replacement/) | Medium |
 ## Two Pointers
 | Problem Name | Difficulty |
@@ -207,6 +208,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 ## Simulation
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0258-add-digits](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/0258-add-digits/) | Easy |
 | [2295-replace-elements-in-an-array](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/2295-replace-elements-in-an-array/) | Medium |
 ## Tree
 | Problem Name | Difficulty |
@@ -290,6 +292,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0204-count-primes](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/0204-count-primes/) | Medium |
+| [0258-add-digits](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/0258-add-digits/) | Easy |
 ## Primality Test
 | Problem Name | Difficulty |
 | ------- | ------- |
