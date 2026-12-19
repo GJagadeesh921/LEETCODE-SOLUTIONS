@@ -26,6 +26,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0229-majority-element-ii](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/0229-majority-element-ii/) | Medium |
 | [0238-product-of-array-except-self](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/0238-product-of-array-except-self/) | Medium |
 | [0239-sliding-window-maximum](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/0239-sliding-window-maximum/) | Hard |
+| [0240-search-a-2d-matrix-ii](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/0240-search-a-2d-matrix-ii/) | Medium |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/1961-check-if-string-is-a-prefix-of-array/) | Easy |
 | [1992-find-all-groups-of-farmland](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/1992-find-all-groups-of-farmland/) | Medium |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/2088-count-fertile-pyramids-in-a-land/) | Hard |
@@ -188,6 +189,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0191-number-of-1-bits](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/0191-number-of-1-bits/) | Easy |
 | [0215-kth-largest-element-in-an-array](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/0215-kth-largest-element-in-an-array/) | Medium |
 | [0218-the-skyline-problem](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/0218-the-skyline-problem/) | Hard |
+| [0240-search-a-2d-matrix-ii](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/0240-search-a-2d-matrix-ii/) | Medium |
 ## Shell
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -236,6 +238,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0200-number-of-islands](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/0200-number-of-islands/) | Medium |
 | [0212-word-search-ii](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/0212-word-search-ii/) | Hard |
 | [0221-maximal-square](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/0221-maximal-square/) | Medium |
+| [0240-search-a-2d-matrix-ii](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/0240-search-a-2d-matrix-ii/) | Medium |
 | [1992-find-all-groups-of-farmland](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/1992-find-all-groups-of-farmland/) | Medium |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/2088-count-fertile-pyramids-in-a-land/) | Hard |
 ## Floyd's Cycle Finding Algorithm
@@ -315,6 +318,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | ------- | ------- |
 | [0209-minimum-size-subarray-sum](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/0209-minimum-size-subarray-sum/) | Medium |
 | [0222-count-complete-tree-nodes](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/0222-count-complete-tree-nodes/) | Medium |
+| [0240-search-a-2d-matrix-ii](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/0240-search-a-2d-matrix-ii/) | Medium |
 ## Prefix Sum
 | Problem Name | Difficulty |
 | ------- | ------- |
