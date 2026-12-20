@@ -51,6 +51,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0219-contains-duplicate-ii](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/0219-contains-duplicate-ii/) | Easy |
 | [0229-majority-element-ii](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/0229-majority-element-ii/) | Medium |
 | [0242-valid-anagram](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/0242-valid-anagram/) | Easy |
+| [0264-ugly-number-ii](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/0264-ugly-number-ii/) | Medium |
 | [2295-replace-elements-in-an-array](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/2295-replace-elements-in-an-array/) | Medium |
 | [2301-match-substring-after-replacement](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/2301-match-substring-after-replacement/) | Hard |
 ## Depth-First Search
@@ -124,6 +125,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0221-maximal-square](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/0221-maximal-square/) | Medium |
 | [0233-number-of-digit-one](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/0233-number-of-digit-one/) | Hard |
 | [0241-different-ways-to-add-parentheses](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/0241-different-ways-to-add-parentheses/) | Medium |
+| [0264-ugly-number-ii](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/0264-ugly-number-ii/) | Medium |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/2086-minimum-number-of-food-buckets-to-feed-the-hamsters/) | Medium |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/2088-count-fertile-pyramids-in-a-land/) | Hard |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/3500-minimum-cost-to-divide-array-into-subarrays/) | Hard |
@@ -185,6 +187,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0241-different-ways-to-add-parentheses](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/0241-different-ways-to-add-parentheses/) | Medium |
 | [0258-add-digits](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/0258-add-digits/) | Easy |
 | [0263-ugly-number](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/0263-ugly-number/) | Easy |
+| [0264-ugly-number-ii](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/0264-ugly-number-ii/) | Medium |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/3732-maximum-product-of-three-elements-after-one-replacement/) | Medium |
 ## Two Pointers
 | Problem Name | Difficulty |
@@ -355,6 +358,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0215-kth-largest-element-in-an-array](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/0215-kth-largest-element-in-an-array/) | Medium |
 | [0218-the-skyline-problem](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/0218-the-skyline-problem/) | Hard |
 | [0239-sliding-window-maximum](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/0239-sliding-window-maximum/) | Hard |
+| [0264-ugly-number-ii](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/0264-ugly-number-ii/) | Medium |
 ## Quickselect
 | Problem Name | Difficulty |
 | ------- | ------- |
