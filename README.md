@@ -132,6 +132,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0233-number-of-digit-one](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/0233-number-of-digit-one/) | Hard |
 | [0241-different-ways-to-add-parentheses](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/0241-different-ways-to-add-parentheses/) | Medium |
 | [0264-ugly-number-ii](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/0264-ugly-number-ii/) | Medium |
+| [0279-perfect-squares](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/0279-perfect-squares/) | Medium |
 | [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/2060-check-if-an-original-string-exists-given-two-encoded-strings/) | Hard |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/2086-minimum-number-of-food-buckets-to-feed-the-hamsters/) | Medium |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/2088-count-fertile-pyramids-in-a-land/) | Hard |
@@ -198,6 +199,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0264-ugly-number-ii](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/0264-ugly-number-ii/) | Medium |
 | [0268-missing-number](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/0268-missing-number/) | Easy |
 | [0273-integer-to-english-words](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/0273-integer-to-english-words/) | Hard |
+| [0279-perfect-squares](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/0279-perfect-squares/) | Medium |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/3732-maximum-product-of-three-elements-after-one-replacement/) | Medium |
 ## Two Pointers
 | Problem Name | Difficulty |
@@ -245,6 +247,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0207-course-schedule](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/0207-course-schedule/) | Medium |
 | [0210-course-schedule-ii](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/0210-course-schedule-ii/) | Medium |
 | [0226-invert-binary-tree](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/0226-invert-binary-tree/) | Easy |
+| [0279-perfect-squares](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/0279-perfect-squares/) | Medium |
 | [1992-find-all-groups-of-farmland](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/1992-find-all-groups-of-farmland/) | Medium |
 ## Binary Tree
 | Problem Name | Difficulty |
@@ -474,4 +477,12 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0278-first-bad-version](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/0278-first-bad-version/) | Easy |
+## Knapsack Problem
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0279-perfect-squares](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/0279-perfect-squares/) | Medium |
+## Complete Knapsack
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0279-perfect-squares](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/0279-perfect-squares/) | Medium |
 <!---LeetCode Topics End-->
