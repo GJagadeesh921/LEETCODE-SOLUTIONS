@@ -30,6 +30,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0260-single-number-iii](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/0260-single-number-iii/) | Medium |
 | [0268-missing-number](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/0268-missing-number/) | Easy |
 | [0274-h-index](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/0274-h-index/) | Medium |
+| [0275-h-index-ii](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/0275-h-index-ii/) | Medium |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/1961-check-if-string-is-a-prefix-of-array/) | Easy |
 | [1992-find-all-groups-of-farmland](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/1992-find-all-groups-of-farmland/) | Medium |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/2088-count-fertile-pyramids-in-a-land/) | Hard |
@@ -353,6 +354,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0222-count-complete-tree-nodes](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/0222-count-complete-tree-nodes/) | Medium |
 | [0240-search-a-2d-matrix-ii](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/0240-search-a-2d-matrix-ii/) | Medium |
 | [0268-missing-number](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/0268-missing-number/) | Easy |
+| [0275-h-index-ii](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/0275-h-index-ii/) | Medium |
 ## Prefix Sum
 | Problem Name | Difficulty |
 | ------- | ------- |
