@@ -32,6 +32,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0274-h-index](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/0274-h-index/) | Medium |
 | [0275-h-index-ii](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/0275-h-index-ii/) | Medium |
 | [0283-move-zeroes](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/0283-move-zeroes/) | Easy |
+| [0284-peeking-iterator](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/0284-peeking-iterator/) | Medium |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/1961-check-if-string-is-a-prefix-of-array/) | Easy |
 | [1992-find-all-groups-of-farmland](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/1992-find-all-groups-of-farmland/) | Medium |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/2088-count-fertile-pyramids-in-a-land/) | Hard |
@@ -352,6 +353,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0211-design-add-and-search-words-data-structure](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/0211-design-add-and-search-words-data-structure/) | Medium |
 | [0225-implement-stack-using-queues](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/0225-implement-stack-using-queues/) | Easy |
 | [0232-implement-queue-using-stacks](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/0232-implement-queue-using-stacks/) | Easy |
+| [0284-peeking-iterator](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/0284-peeking-iterator/) | Medium |
 ## Trie
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -495,4 +497,8 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0279-perfect-squares](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/0279-perfect-squares/) | Medium |
+## Iterator
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0284-peeking-iterator](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/0284-peeking-iterator/) | Medium |
 <!---LeetCode Topics End-->
