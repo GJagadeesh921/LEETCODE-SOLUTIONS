@@ -78,6 +78,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0235-lowest-common-ancestor-of-a-binary-search-tree](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/0235-lowest-common-ancestor-of-a-binary-search-tree/) | Medium |
 | [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/0236-lowest-common-ancestor-of-a-binary-tree/) | Medium |
 | [0257-binary-tree-paths](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/0257-binary-tree-paths/) | Easy |
+| [0297-serialize-and-deserialize-binary-tree](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/0297-serialize-and-deserialize-binary-tree/) | Hard |
 | [1992-find-all-groups-of-farmland](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/1992-find-all-groups-of-farmland/) | Medium |
 | [2097-valid-arrangement-of-pairs](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/2097-valid-arrangement-of-pairs/) | Hard |
 ## Graph Theory
@@ -125,6 +126,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0273-integer-to-english-words](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/0273-integer-to-english-words/) | Hard |
 | [0282-expression-add-operators](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/0282-expression-add-operators/) | Hard |
 | [0290-word-pattern](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/0290-word-pattern/) | Easy |
+| [0297-serialize-and-deserialize-binary-tree](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/0297-serialize-and-deserialize-binary-tree/) | Hard |
 | [1844-replace-all-digits-with-characters](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/1844-replace-all-digits-with-characters/) | Easy |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/1961-check-if-string-is-a-prefix-of-array/) | Easy |
 | [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/2060-check-if-an-original-string-exists-given-two-encoded-strings/) | Hard |
@@ -259,6 +261,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0235-lowest-common-ancestor-of-a-binary-search-tree](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/0235-lowest-common-ancestor-of-a-binary-search-tree/) | Medium |
 | [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/0236-lowest-common-ancestor-of-a-binary-tree/) | Medium |
 | [0257-binary-tree-paths](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/0257-binary-tree-paths/) | Easy |
+| [0297-serialize-and-deserialize-binary-tree](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/0297-serialize-and-deserialize-binary-tree/) | Hard |
 ## Breadth-First Search
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -268,6 +271,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0210-course-schedule-ii](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/0210-course-schedule-ii/) | Medium |
 | [0226-invert-binary-tree](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/0226-invert-binary-tree/) | Easy |
 | [0279-perfect-squares](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/0279-perfect-squares/) | Medium |
+| [0297-serialize-and-deserialize-binary-tree](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/0297-serialize-and-deserialize-binary-tree/) | Hard |
 | [1992-find-all-groups-of-farmland](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/1992-find-all-groups-of-farmland/) | Medium |
 ## Binary Tree
 | Problem Name | Difficulty |
@@ -279,6 +283,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0235-lowest-common-ancestor-of-a-binary-search-tree](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/0235-lowest-common-ancestor-of-a-binary-search-tree/) | Medium |
 | [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/0236-lowest-common-ancestor-of-a-binary-tree/) | Medium |
 | [0257-binary-tree-paths](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/0257-binary-tree-paths/) | Easy |
+| [0297-serialize-and-deserialize-binary-tree](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/0297-serialize-and-deserialize-binary-tree/) | Hard |
 ## Union-Find
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -370,6 +375,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0232-implement-queue-using-stacks](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/0232-implement-queue-using-stacks/) | Easy |
 | [0284-peeking-iterator](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/0284-peeking-iterator/) | Medium |
 | [0295-find-median-from-data-stream](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/0295-find-median-from-data-stream/) | Hard |
+| [0297-serialize-and-deserialize-binary-tree](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/0297-serialize-and-deserialize-binary-tree/) | Hard |
 ## Trie
 | Problem Name | Difficulty |
 | ------- | ------- |
