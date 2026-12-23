@@ -215,6 +215,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0273-integer-to-english-words](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/0273-integer-to-english-words/) | Hard |
 | [0279-perfect-squares](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/0279-perfect-squares/) | Medium |
 | [0282-expression-add-operators](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/0282-expression-add-operators/) | Hard |
+| [0292-nim-game](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/0292-nim-game/) | Easy |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/3732-maximum-product-of-three-elements-after-one-replacement/) | Medium |
 ## Two Pointers
 | Problem Name | Difficulty |
@@ -518,4 +519,24 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0287-find-the-duplicate-number](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/0287-find-the-duplicate-number/) | Medium |
+## Brainteaser
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0292-nim-game](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/0292-nim-game/) | Easy |
+## Minimax
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0292-nim-game](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/0292-nim-game/) | Easy |
+## Game Theory
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0292-nim-game](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/0292-nim-game/) | Easy |
+## Nim Game
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0292-nim-game](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/0292-nim-game/) | Easy |
+## Impartial Game
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0292-nim-game](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/0292-nim-game/) | Easy |
 <!---LeetCode Topics End-->
