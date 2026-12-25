@@ -142,6 +142,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0299-bulls-and-cows](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/0299-bulls-and-cows/) | Medium |
 | [0301-remove-invalid-parentheses](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/0301-remove-invalid-parentheses/) | Hard |
 | [0306-additive-number](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/0306-additive-number/) | Medium |
+| [0316-remove-duplicate-letters](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/0316-remove-duplicate-letters/) | Medium |
 | [1844-replace-all-digits-with-characters](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/1844-replace-all-digits-with-characters/) | Easy |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/1961-check-if-string-is-a-prefix-of-array/) | Easy |
 | [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/2060-check-if-an-original-string-exists-given-two-encoded-strings/) | Hard |
@@ -174,6 +175,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 ## Greedy
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0316-remove-duplicate-letters](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/0316-remove-duplicate-letters/) | Medium |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/2086-minimum-number-of-food-buckets-to-feed-the-hamsters/) | Medium |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/3732-maximum-product-of-three-elements-after-one-replacement/) | Medium |
@@ -494,6 +496,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0227-basic-calculator-ii](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/0227-basic-calculator-ii/) | Medium |
 | [0232-implement-queue-using-stacks](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/0232-implement-queue-using-stacks/) | Easy |
 | [0234-palindrome-linked-list](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/0234-palindrome-linked-list/) | Easy |
+| [0316-remove-duplicate-letters](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/0316-remove-duplicate-letters/) | Medium |
 | [2104-sum-of-subarray-ranges](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/2104-sum-of-subarray-ranges/) | Medium |
 ## Queue
 | Problem Name | Difficulty |
@@ -549,6 +552,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 ## Monotonic Stack
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0316-remove-duplicate-letters](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/0316-remove-duplicate-letters/) | Medium |
 | [2104-sum-of-subarray-ranges](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/2104-sum-of-subarray-ranges/) | Medium |
 ## Counting Sort
 | Problem Name | Difficulty |
