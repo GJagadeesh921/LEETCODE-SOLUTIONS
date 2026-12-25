@@ -251,6 +251,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0292-nim-game](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/0292-nim-game/) | Easy |
 | [0313-super-ugly-number](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/0313-super-ugly-number/) | Medium |
 | [0319-bulb-switcher](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/0319-bulb-switcher/) | Medium |
+| [0326-power-of-three](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/0326-power-of-three/) | Easy |
 | [0672-bulb-switcher-ii](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/0672-bulb-switcher-ii/) | Medium |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/3732-maximum-product-of-three-elements-after-one-replacement/) | Medium |
 ## Two Pointers
@@ -379,6 +380,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0234-palindrome-linked-list](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/0234-palindrome-linked-list/) | Easy |
 | [0241-different-ways-to-add-parentheses](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/0241-different-ways-to-add-parentheses/) | Medium |
 | [0273-integer-to-english-words](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/0273-integer-to-english-words/) | Hard |
+| [0326-power-of-three](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/0326-power-of-three/) | Easy |
 ## Enumeration
 | Problem Name | Difficulty |
 | ------- | ------- |
