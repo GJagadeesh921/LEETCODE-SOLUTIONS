@@ -46,6 +46,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0318-maximum-product-of-word-lengths](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/0318-maximum-product-of-word-lengths/) | Medium |
 | [0321-create-maximum-number](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/0321-create-maximum-number/) | Hard |
 | [0322-coin-change](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/0322-coin-change/) | Medium |
+| [0324-wiggle-sort-ii](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/0324-wiggle-sort-ii/) | Medium |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/1961-check-if-string-is-a-prefix-of-array/) | Easy |
 | [1992-find-all-groups-of-farmland](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/1992-find-all-groups-of-farmland/) | Medium |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/2088-count-fertile-pyramids-in-a-land/) | Hard |
@@ -182,6 +183,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | ------- | ------- |
 | [0316-remove-duplicate-letters](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/0316-remove-duplicate-letters/) | Medium |
 | [0321-create-maximum-number](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/0321-create-maximum-number/) | Hard |
+| [0324-wiggle-sort-ii](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/0324-wiggle-sort-ii/) | Medium |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/2086-minimum-number-of-food-buckets-to-feed-the-hamsters/) | Medium |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/3732-maximum-product-of-three-elements-after-one-replacement/) | Medium |
@@ -273,6 +275,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0240-search-a-2d-matrix-ii](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/0240-search-a-2d-matrix-ii/) | Medium |
 | [0307-range-sum-query-mutable](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/0307-range-sum-query-mutable/) | Medium |
 | [0315-count-of-smaller-numbers-after-self](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/0315-count-of-smaller-numbers-after-self/) | Hard |
+| [0324-wiggle-sort-ii](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/0324-wiggle-sort-ii/) | Medium |
 ## Shell
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -355,6 +358,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0268-missing-number](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/0268-missing-number/) | Easy |
 | [0274-h-index](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/0274-h-index/) | Medium |
 | [0295-find-median-from-data-stream](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/0295-find-median-from-data-stream/) | Hard |
+| [0324-wiggle-sort-ii](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/0324-wiggle-sort-ii/) | Medium |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/3732-maximum-product-of-three-elements-after-one-replacement/) | Medium |
 ## Linked List
@@ -467,6 +471,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0215-kth-largest-element-in-an-array](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/0215-kth-largest-element-in-an-array/) | Medium |
+| [0324-wiggle-sort-ii](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/0324-wiggle-sort-ii/) | Medium |
 ## Binary Indexed Tree
 | Problem Name | Difficulty |
 | ------- | ------- |
