@@ -42,6 +42,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0309-best-time-to-buy-and-sell-stock-with-cooldown](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/0309-best-time-to-buy-and-sell-stock-with-cooldown/) | Medium |
 | [0312-burst-balloons](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/0312-burst-balloons/) | Hard |
 | [0313-super-ugly-number](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/0313-super-ugly-number/) | Medium |
+| [0315-count-of-smaller-numbers-after-self](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/0315-count-of-smaller-numbers-after-self/) | Hard |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/1961-check-if-string-is-a-prefix-of-array/) | Easy |
 | [1992-find-all-groups-of-farmland](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/1992-find-all-groups-of-farmland/) | Medium |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/2088-count-fertile-pyramids-in-a-land/) | Hard |
@@ -261,6 +262,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0218-the-skyline-problem](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/0218-the-skyline-problem/) | Hard |
 | [0240-search-a-2d-matrix-ii](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/0240-search-a-2d-matrix-ii/) | Medium |
 | [0307-range-sum-query-mutable](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/0307-range-sum-query-mutable/) | Medium |
+| [0315-count-of-smaller-numbers-after-self](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/0315-count-of-smaller-numbers-after-self/) | Hard |
 ## Shell
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -424,6 +426,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0278-first-bad-version](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/0278-first-bad-version/) | Easy |
 | [0287-find-the-duplicate-number](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/0287-find-the-duplicate-number/) | Medium |
 | [0300-longest-increasing-subsequence](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/0300-longest-increasing-subsequence/) | Medium |
+| [0315-count-of-smaller-numbers-after-self](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/0315-count-of-smaller-numbers-after-self/) | Hard |
 ## Prefix Sum
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -458,11 +461,13 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | ------- | ------- |
 | [0218-the-skyline-problem](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/0218-the-skyline-problem/) | Hard |
 | [0307-range-sum-query-mutable](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/0307-range-sum-query-mutable/) | Medium |
+| [0315-count-of-smaller-numbers-after-self](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/0315-count-of-smaller-numbers-after-self/) | Hard |
 ## Segment Tree
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0218-the-skyline-problem](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/0218-the-skyline-problem/) | Hard |
 | [0307-range-sum-query-mutable](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/0307-range-sum-query-mutable/) | Medium |
+| [0315-count-of-smaller-numbers-after-self](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/0315-count-of-smaller-numbers-after-self/) | Hard |
 ## Sweep Line
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -472,6 +477,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | ------- | ------- |
 | [0218-the-skyline-problem](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/0218-the-skyline-problem/) | Hard |
 | [0220-contains-duplicate-iii](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/0220-contains-duplicate-iii/) | Hard |
+| [0315-count-of-smaller-numbers-after-self](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/0315-count-of-smaller-numbers-after-self/) | Hard |
 ## Bucket Sort
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -601,4 +607,12 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0307-range-sum-query-mutable](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/0307-range-sum-query-mutable/) | Medium |
+## Merge Sort
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0315-count-of-smaller-numbers-after-self](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/0315-count-of-smaller-numbers-after-self/) | Hard |
+## Treap
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0315-count-of-smaller-numbers-after-self](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/0315-count-of-smaller-numbers-after-self/) | Hard |
 <!---LeetCode Topics End-->
