@@ -87,6 +87,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0257-binary-tree-paths](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/0257-binary-tree-paths/) | Easy |
 | [0297-serialize-and-deserialize-binary-tree](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/0297-serialize-and-deserialize-binary-tree/) | Hard |
 | [0310-minimum-height-trees](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/0310-minimum-height-trees/) | Medium |
+| [0672-bulb-switcher-ii](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/0672-bulb-switcher-ii/) | Medium |
 | [1992-find-all-groups-of-farmland](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/1992-find-all-groups-of-farmland/) | Medium |
 | [2097-valid-arrangement-of-pairs](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/2097-valid-arrangement-of-pairs/) | Hard |
 ## Graph Theory
@@ -189,6 +190,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0260-single-number-iii](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/0260-single-number-iii/) | Medium |
 | [0268-missing-number](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/0268-missing-number/) | Easy |
 | [0287-find-the-duplicate-number](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/0287-find-the-duplicate-number/) | Medium |
+| [0672-bulb-switcher-ii](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/0672-bulb-switcher-ii/) | Medium |
 ## Sliding Window
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -234,6 +236,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0282-expression-add-operators](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/0282-expression-add-operators/) | Hard |
 | [0292-nim-game](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/0292-nim-game/) | Easy |
 | [0319-bulb-switcher](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/0319-bulb-switcher/) | Medium |
+| [0672-bulb-switcher-ii](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/0672-bulb-switcher-ii/) | Medium |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/3732-maximum-product-of-three-elements-after-one-replacement/) | Medium |
 ## Two Pointers
 | Problem Name | Difficulty |
@@ -291,6 +294,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0297-serialize-and-deserialize-binary-tree](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/0297-serialize-and-deserialize-binary-tree/) | Hard |
 | [0301-remove-invalid-parentheses](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/0301-remove-invalid-parentheses/) | Hard |
 | [0310-minimum-height-trees](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/0310-minimum-height-trees/) | Medium |
+| [0672-bulb-switcher-ii](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/0672-bulb-switcher-ii/) | Medium |
 | [1992-find-all-groups-of-farmland](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/1992-find-all-groups-of-farmland/) | Medium |
 ## Binary Tree
 | Problem Name | Difficulty |
