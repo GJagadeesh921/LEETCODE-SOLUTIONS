@@ -44,6 +44,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0313-super-ugly-number](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/0313-super-ugly-number/) | Medium |
 | [0315-count-of-smaller-numbers-after-self](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/0315-count-of-smaller-numbers-after-self/) | Hard |
 | [0318-maximum-product-of-word-lengths](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/0318-maximum-product-of-word-lengths/) | Medium |
+| [0321-create-maximum-number](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/0321-create-maximum-number/) | Hard |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/1961-check-if-string-is-a-prefix-of-array/) | Easy |
 | [1992-find-all-groups-of-farmland](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/1992-find-all-groups-of-farmland/) | Medium |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/2088-count-fertile-pyramids-in-a-land/) | Hard |
@@ -178,6 +179,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0316-remove-duplicate-letters](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/0316-remove-duplicate-letters/) | Medium |
+| [0321-create-maximum-number](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/0321-create-maximum-number/) | Hard |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/2086-minimum-number-of-food-buckets-to-feed-the-hamsters/) | Medium |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/3732-maximum-product-of-three-elements-after-one-replacement/) | Medium |
@@ -256,6 +258,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0283-move-zeroes](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/0283-move-zeroes/) | Easy |
 | [0287-find-the-duplicate-number](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/0287-find-the-duplicate-number/) | Medium |
 | [0295-find-median-from-data-stream](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/0295-find-median-from-data-stream/) | Hard |
+| [0321-create-maximum-number](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/0321-create-maximum-number/) | Hard |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/1961-check-if-string-is-a-prefix-of-array/) | Easy |
 | [3983-subsequence-after-one-replacement](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/3983-subsequence-after-one-replacement/) | Medium |
 ## Divide and Conquer
@@ -500,6 +503,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0232-implement-queue-using-stacks](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/0232-implement-queue-using-stacks/) | Easy |
 | [0234-palindrome-linked-list](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/0234-palindrome-linked-list/) | Easy |
 | [0316-remove-duplicate-letters](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/0316-remove-duplicate-letters/) | Medium |
+| [0321-create-maximum-number](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/0321-create-maximum-number/) | Hard |
 | [2104-sum-of-subarray-ranges](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/2104-sum-of-subarray-ranges/) | Medium |
 ## Queue
 | Problem Name | Difficulty |
@@ -556,6 +560,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0316-remove-duplicate-letters](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/0316-remove-duplicate-letters/) | Medium |
+| [0321-create-maximum-number](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/0321-create-maximum-number/) | Hard |
 | [2104-sum-of-subarray-ranges](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/2104-sum-of-subarray-ranges/) | Medium |
 ## Counting Sort
 | Problem Name | Difficulty |
