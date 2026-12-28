@@ -106,6 +106,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0310-minimum-height-trees](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/0310-minimum-height-trees/) | Medium |
 | [0329-longest-increasing-path-in-a-matrix](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/0329-longest-increasing-path-in-a-matrix/) | Hard |
 | [0332-reconstruct-itinerary](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/0332-reconstruct-itinerary/) | Hard |
+| [0337-house-robber-iii](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/0337-house-robber-iii/) | Medium |
 | [0672-bulb-switcher-ii](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/0672-bulb-switcher-ii/) | Medium |
 | [1992-find-all-groups-of-farmland](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/1992-find-all-groups-of-farmland/) | Medium |
 | [2097-valid-arrangement-of-pairs](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/2097-valid-arrangement-of-pairs/) | Hard |
@@ -194,6 +195,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0313-super-ugly-number](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/0313-super-ugly-number/) | Medium |
 | [0322-coin-change](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/0322-coin-change/) | Medium |
 | [0329-longest-increasing-path-in-a-matrix](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/0329-longest-increasing-path-in-a-matrix/) | Hard |
+| [0337-house-robber-iii](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/0337-house-robber-iii/) | Medium |
 | [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/2060-check-if-an-original-string-exists-given-two-encoded-strings/) | Hard |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/2086-minimum-number-of-food-buckets-to-feed-the-hamsters/) | Medium |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/2088-count-fertile-pyramids-in-a-land/) | Hard |
@@ -330,6 +332,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0257-binary-tree-paths](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/0257-binary-tree-paths/) | Easy |
 | [0297-serialize-and-deserialize-binary-tree](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/0297-serialize-and-deserialize-binary-tree/) | Hard |
 | [0331-verify-preorder-serialization-of-a-binary-tree](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/0331-verify-preorder-serialization-of-a-binary-tree/) | Medium |
+| [0337-house-robber-iii](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/0337-house-robber-iii/) | Medium |
 ## Breadth-First Search
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -358,6 +361,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0257-binary-tree-paths](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/0257-binary-tree-paths/) | Easy |
 | [0297-serialize-and-deserialize-binary-tree](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/0297-serialize-and-deserialize-binary-tree/) | Hard |
 | [0331-verify-preorder-serialization-of-a-binary-tree](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/0331-verify-preorder-serialization-of-a-binary-tree/) | Medium |
+| [0337-house-robber-iii](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/0337-house-robber-iii/) | Medium |
 ## Union-Find
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -689,4 +693,8 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | ------- | ------- |
 | [0315-count-of-smaller-numbers-after-self](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/0315-count-of-smaller-numbers-after-self/) | Hard |
 | [0327-count-of-range-sum](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/0327-count-of-range-sum/) | Hard |
+## DP on Trees
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0337-house-robber-iii](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/0337-house-robber-iii/) | Medium |
 <!---LeetCode Topics End-->
