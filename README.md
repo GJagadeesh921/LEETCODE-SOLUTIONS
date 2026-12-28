@@ -51,6 +51,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0329-longest-increasing-path-in-a-matrix](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/0329-longest-increasing-path-in-a-matrix/) | Hard |
 | [0330-patching-array](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/0330-patching-array/) | Hard |
 | [0332-reconstruct-itinerary](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/0332-reconstruct-itinerary/) | Hard |
+| [0334-increasing-triplet-subsequence](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/0334-increasing-triplet-subsequence/) | Medium |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/1961-check-if-string-is-a-prefix-of-array/) | Easy |
 | [1992-find-all-groups-of-farmland](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/1992-find-all-groups-of-farmland/) | Medium |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/2088-count-fertile-pyramids-in-a-land/) | Hard |
@@ -202,6 +203,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0321-create-maximum-number](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/0321-create-maximum-number/) | Hard |
 | [0324-wiggle-sort-ii](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/0324-wiggle-sort-ii/) | Medium |
 | [0330-patching-array](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/0330-patching-array/) | Hard |
+| [0334-increasing-triplet-subsequence](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/0334-increasing-triplet-subsequence/) | Medium |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/2086-minimum-number-of-food-buckets-to-feed-the-hamsters/) | Medium |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/3732-maximum-product-of-three-elements-after-one-replacement/) | Medium |
@@ -664,6 +666,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0300-longest-increasing-subsequence](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/0300-longest-increasing-subsequence/) | Medium |
+| [0334-increasing-triplet-subsequence](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/0334-increasing-triplet-subsequence/) | Medium |
 ## Sqrt Decomposition
 | Problem Name | Difficulty |
 | ------- | ------- |
