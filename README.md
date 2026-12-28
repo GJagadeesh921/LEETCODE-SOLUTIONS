@@ -63,6 +63,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element/) | Medium |
 | [3842-toggle-light-bulbs](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/3842-toggle-light-bulbs/) | Easy |
 | [3872-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/3872-longest-arithmetic-sequence-after-changing-at-most-one-element/) | Medium |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/3964-minimum-lights-to-illuminate-a-road/) | Medium |
 ## Hash Table
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -481,6 +482,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0303-range-sum-query-immutable](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/0303-range-sum-query-immutable/) | Easy |
 | [0304-range-sum-query-2d-immutable](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/0304-range-sum-query-2d-immutable/) | Medium |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/3500-minimum-cost-to-divide-array-into-subarrays/) | Hard |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/3964-minimum-lights-to-illuminate-a-road/) | Medium |
 ## Backtracking
 | Problem Name | Difficulty |
 | ------- | ------- |
