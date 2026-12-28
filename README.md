@@ -52,6 +52,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0330-patching-array](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/0330-patching-array/) | Hard |
 | [0332-reconstruct-itinerary](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/0332-reconstruct-itinerary/) | Hard |
 | [0334-increasing-triplet-subsequence](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/0334-increasing-triplet-subsequence/) | Medium |
+| [0335-self-crossing](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/0335-self-crossing/) | Hard |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/1961-check-if-string-is-a-prefix-of-array/) | Easy |
 | [1992-find-all-groups-of-farmland](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/1992-find-all-groups-of-farmland/) | Medium |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/2088-count-fertile-pyramids-in-a-land/) | Hard |
@@ -272,6 +273,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0313-super-ugly-number](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/0313-super-ugly-number/) | Medium |
 | [0319-bulb-switcher](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/0319-bulb-switcher/) | Medium |
 | [0326-power-of-three](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/0326-power-of-three/) | Easy |
+| [0335-self-crossing](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/0335-self-crossing/) | Hard |
 | [0672-bulb-switcher-ii](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/0672-bulb-switcher-ii/) | Medium |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/3732-maximum-product-of-three-elements-after-one-replacement/) | Medium |
 ## Two Pointers
@@ -541,6 +543,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0223-rectangle-area](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/0223-rectangle-area/) | Medium |
+| [0335-self-crossing](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/0335-self-crossing/) | Hard |
 ## Stack
 | Problem Name | Difficulty |
 | ------- | ------- |
