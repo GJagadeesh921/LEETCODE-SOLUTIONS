@@ -121,6 +121,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0310-minimum-height-trees](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/0310-minimum-height-trees/) | Medium |
 | [0329-longest-increasing-path-in-a-matrix](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/0329-longest-increasing-path-in-a-matrix/) | Hard |
 | [0332-reconstruct-itinerary](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/0332-reconstruct-itinerary/) | Hard |
+| [1791-find-center-of-star-graph](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/1791-find-center-of-star-graph/) | Easy |
 | [2097-valid-arrangement-of-pairs](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/2097-valid-arrangement-of-pairs/) | Hard |
 | [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/3530-maximum-profit-from-valid-topological-order-in-dag/) | Hard |
 ## Eulerian Circuit
