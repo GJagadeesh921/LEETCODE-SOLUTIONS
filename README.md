@@ -240,6 +240,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0287-find-the-duplicate-number](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/0287-find-the-duplicate-number/) | Medium |
 | [0318-maximum-product-of-word-lengths](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/0318-maximum-product-of-word-lengths/) | Medium |
 | [0338-counting-bits](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/0338-counting-bits/) | Easy |
+| [0342-power-of-four](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/0342-power-of-four/) | Easy |
 | [0672-bulb-switcher-ii](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/0672-bulb-switcher-ii/) | Medium |
 | [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/3530-maximum-profit-from-valid-topological-order-in-dag/) | Hard |
 ## Sliding Window
@@ -291,6 +292,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0319-bulb-switcher](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/0319-bulb-switcher/) | Medium |
 | [0326-power-of-three](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/0326-power-of-three/) | Easy |
 | [0335-self-crossing](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/0335-self-crossing/) | Hard |
+| [0342-power-of-four](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/0342-power-of-four/) | Easy |
 | [0672-bulb-switcher-ii](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/0672-bulb-switcher-ii/) | Medium |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/3732-maximum-product-of-three-elements-after-one-replacement/) | Medium |
 ## Two Pointers
@@ -432,6 +434,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0241-different-ways-to-add-parentheses](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/0241-different-ways-to-add-parentheses/) | Medium |
 | [0273-integer-to-english-words](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/0273-integer-to-english-words/) | Hard |
 | [0326-power-of-three](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/0326-power-of-three/) | Easy |
+| [0342-power-of-four](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/0342-power-of-four/) | Easy |
 ## Enumeration
 | Problem Name | Difficulty |
 | ------- | ------- |
