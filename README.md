@@ -204,6 +204,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0329-longest-increasing-path-in-a-matrix](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/0329-longest-increasing-path-in-a-matrix/) | Hard |
 | [0337-house-robber-iii](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/0337-house-robber-iii/) | Medium |
 | [0338-counting-bits](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/0338-counting-bits/) | Easy |
+| [0343-integer-break](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/0343-integer-break/) | Medium |
 | [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/2060-check-if-an-original-string-exists-given-two-encoded-strings/) | Hard |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/2086-minimum-number-of-food-buckets-to-feed-the-hamsters/) | Medium |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/2088-count-fertile-pyramids-in-a-land/) | Hard |
@@ -293,6 +294,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0326-power-of-three](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/0326-power-of-three/) | Easy |
 | [0335-self-crossing](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/0335-self-crossing/) | Hard |
 | [0342-power-of-four](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/0342-power-of-four/) | Easy |
+| [0343-integer-break](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/0343-integer-break/) | Medium |
 | [0672-bulb-switcher-ii](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/0672-bulb-switcher-ii/) | Medium |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/3732-maximum-product-of-three-elements-after-one-replacement/) | Medium |
 ## Two Pointers
