@@ -92,6 +92,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0347-top-k-frequent-elements](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/0347-top-k-frequent-elements/) | Medium |
 | [0349-intersection-of-two-arrays](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/0349-intersection-of-two-arrays/) | Easy |
 | [0350-intersection-of-two-arrays-ii](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/0350-intersection-of-two-arrays-ii/) | Easy |
+| [0352-data-stream-as-disjoint-intervals](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/0352-data-stream-as-disjoint-intervals/) | Hard |
 | [1796-second-largest-digit-in-a-string](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/1796-second-largest-digit-in-a-string/) | Easy |
 | [2053-kth-distinct-string-in-an-array](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/2053-kth-distinct-string-in-an-array/) | Easy |
 | [2262-total-appeal-of-a-string](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/2262-total-appeal-of-a-string/) | Hard |
@@ -397,6 +398,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0200-number-of-islands](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/0200-number-of-islands/) | Medium |
+| [0352-data-stream-as-disjoint-intervals](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/0352-data-stream-as-disjoint-intervals/) | Hard |
 ## Matrix
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -504,6 +506,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0304-range-sum-query-2d-immutable](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/0304-range-sum-query-2d-immutable/) | Medium |
 | [0307-range-sum-query-mutable](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/0307-range-sum-query-mutable/) | Medium |
 | [0341-flatten-nested-list-iterator](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/0341-flatten-nested-list-iterator/) | Medium |
+| [0352-data-stream-as-disjoint-intervals](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/0352-data-stream-as-disjoint-intervals/) | Hard |
 ## Trie
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -526,6 +529,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0327-count-of-range-sum](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/0327-count-of-range-sum/) | Hard |
 | [0349-intersection-of-two-arrays](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/0349-intersection-of-two-arrays/) | Easy |
 | [0350-intersection-of-two-arrays-ii](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/0350-intersection-of-two-arrays-ii/) | Easy |
+| [0352-data-stream-as-disjoint-intervals](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/0352-data-stream-as-disjoint-intervals/) | Hard |
 ## Prefix Sum
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -585,6 +589,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0220-contains-duplicate-iii](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/0220-contains-duplicate-iii/) | Hard |
 | [0315-count-of-smaller-numbers-after-self](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/0315-count-of-smaller-numbers-after-self/) | Hard |
 | [0327-count-of-range-sum](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/0327-count-of-range-sum/) | Hard |
+| [0352-data-stream-as-disjoint-intervals](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/0352-data-stream-as-disjoint-intervals/) | Hard |
 ## Bucket Sort
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -721,6 +726,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0295-find-median-from-data-stream](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/0295-find-median-from-data-stream/) | Hard |
+| [0352-data-stream-as-disjoint-intervals](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/0352-data-stream-as-disjoint-intervals/) | Hard |
 ## Longest Increasing Subsequence
 | Problem Name | Difficulty |
 | ------- | ------- |
