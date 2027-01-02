@@ -55,6 +55,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0335-self-crossing](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/0335-self-crossing/) | Hard |
 | [0336-palindrome-pairs](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/0336-palindrome-pairs/) | Hard |
 | [0347-top-k-frequent-elements](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/0347-top-k-frequent-elements/) | Medium |
+| [0349-intersection-of-two-arrays](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/0349-intersection-of-two-arrays/) | Easy |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/1961-check-if-string-is-a-prefix-of-array/) | Easy |
 | [1992-find-all-groups-of-farmland](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/1992-find-all-groups-of-farmland/) | Medium |
 | [2053-kth-distinct-string-in-an-array](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/2053-kth-distinct-string-in-an-array/) | Easy |
@@ -88,6 +89,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0299-bulls-and-cows](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/0299-bulls-and-cows/) | Medium |
 | [0336-palindrome-pairs](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/0336-palindrome-pairs/) | Hard |
 | [0347-top-k-frequent-elements](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/0347-top-k-frequent-elements/) | Medium |
+| [0349-intersection-of-two-arrays](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/0349-intersection-of-two-arrays/) | Easy |
 | [1796-second-largest-digit-in-a-string](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/1796-second-largest-digit-in-a-string/) | Easy |
 | [2053-kth-distinct-string-in-an-array](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/2053-kth-distinct-string-in-an-array/) | Easy |
 | [2262-total-appeal-of-a-string](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/2262-total-appeal-of-a-string/) | Hard |
@@ -315,6 +317,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0321-create-maximum-number](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/0321-create-maximum-number/) | Hard |
 | [0344-reverse-string](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/0344-reverse-string/) | Easy |
 | [0345-reverse-vowels-of-a-string](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/0345-reverse-vowels-of-a-string/) | Easy |
+| [0349-intersection-of-two-arrays](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/0349-intersection-of-two-arrays/) | Easy |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/1961-check-if-string-is-a-prefix-of-array/) | Easy |
 | [3983-subsequence-after-one-replacement](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/3983-subsequence-after-one-replacement/) | Medium |
 ## Divide and Conquer
@@ -423,6 +426,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0324-wiggle-sort-ii](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/0324-wiggle-sort-ii/) | Medium |
 | [0332-reconstruct-itinerary](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/0332-reconstruct-itinerary/) | Hard |
 | [0347-top-k-frequent-elements](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/0347-top-k-frequent-elements/) | Medium |
+| [0349-intersection-of-two-arrays](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/0349-intersection-of-two-arrays/) | Easy |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/3732-maximum-product-of-three-elements-after-one-replacement/) | Medium |
 | [3842-toggle-light-bulbs](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/3842-toggle-light-bulbs/) | Easy |
@@ -516,6 +520,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0300-longest-increasing-subsequence](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/0300-longest-increasing-subsequence/) | Medium |
 | [0315-count-of-smaller-numbers-after-self](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/0315-count-of-smaller-numbers-after-self/) | Hard |
 | [0327-count-of-range-sum](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/0327-count-of-range-sum/) | Hard |
+| [0349-intersection-of-two-arrays](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/0349-intersection-of-two-arrays/) | Easy |
 ## Prefix Sum
 | Problem Name | Difficulty |
 | ------- | ------- |
