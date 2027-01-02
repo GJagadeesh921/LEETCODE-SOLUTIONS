@@ -86,6 +86,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0290-word-pattern](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/0290-word-pattern/) | Easy |
 | [0299-bulls-and-cows](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/0299-bulls-and-cows/) | Medium |
 | [0336-palindrome-pairs](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/0336-palindrome-pairs/) | Hard |
+| [1796-second-largest-digit-in-a-string](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/1796-second-largest-digit-in-a-string/) | Easy |
 | [2053-kth-distinct-string-in-an-array](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/2053-kth-distinct-string-in-an-array/) | Easy |
 | [2262-total-appeal-of-a-string](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/2262-total-appeal-of-a-string/) | Hard |
 | [2295-replace-elements-in-an-array](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/2295-replace-elements-in-an-array/) | Medium |
@@ -178,6 +179,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0336-palindrome-pairs](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/0336-palindrome-pairs/) | Hard |
 | [0344-reverse-string](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/0344-reverse-string/) | Easy |
 | [0345-reverse-vowels-of-a-string](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/0345-reverse-vowels-of-a-string/) | Easy |
+| [1796-second-largest-digit-in-a-string](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/1796-second-largest-digit-in-a-string/) | Easy |
 | [1844-replace-all-digits-with-characters](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/1844-replace-all-digits-with-characters/) | Easy |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/1961-check-if-string-is-a-prefix-of-array/) | Easy |
 | [2053-kth-distinct-string-in-an-array](https://github.com/GJagadeesh921/LEETCODE-SOLUTIONS/tree/main/2053-kth-distinct-string-in-an-array/) | Easy |
